@@ -1,8 +1,8 @@
-# Rajasthan Royals — IPL 2027 Auction Intelligence Dashboard
+# Rajasthan Royals - IPL 2027 Auction Intelligence Dashboard
 
 A data-driven scouting dashboard for evaluating IPL batting and bowling performances under pressure and translating those findings into conditional Rajasthan Royals auction priorities.
 
-The application is designed as an **analysis and decision-support tool**, not an auction price predictor or an automated player-selection system. It brings validated player-level metrics, reliability diagnostics, squad context, shortlist decisions, and methodology into one navigable interface.
+The application is designed as an **analysis and decision support tool**, not an auction price predictor or an automated player-selection system. It brings validated player level metrics, reliability diagnostics, squad context, shortlist decisions, and methodology into one navigable interface.
 
 > **Important:** The dashboard reflects the data and project files bundled with this release. The squad directory is a 2026 reference, not an IPL 2027 retention list. Player availability, auction registration, nationality/domestic status, purse, and prices must be verified independently before any real auction decision.
 
